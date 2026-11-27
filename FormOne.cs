@@ -706,9 +706,9 @@ namespace ChessTournamentPairing2
             string versionStr = version != null ? $"{version.Major}.{version.Minor}.{version.Build}" : "1.0.1";
 
             // 2. Читаем текст инструкции из файла рядом с .exe
-            string mdPath = Path.Combine(Application.StartupPath, "README.md");
-            string txtPath = Path.Combine(Application.StartupPath, "README.txt");
-            string helpText = "Файл инструкции (README.md) не найден в папке с программой.";
+            string mdPath = Path.Combine(Application.StartupPath, "Instruction.md");
+            string txtPath = Path.Combine(Application.StartupPath, "Instruction.txt");
+            string helpText = "Файл инструкции (Instruction.md) не найден в папке с программой.";
 
             if (File.Exists(mdPath))
             {
