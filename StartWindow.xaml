@@ -1,0 +1,67 @@
+﻿<Window x:Name="StartingWindow" x:Class="ChessTournamentPairing2.StartWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ChessTournamentPairing2"
+        mc:Ignorable="d"
+         Title="Astrogon_Labs - Шахматный судья" Height="420" Width="650"
+        WindowStartupLocation="CenterScreen" ResizeMode="CanResize"
+        Background="Bisque" Closed="StartingWindow_Closed" Closing="StartingWindow_Closing" >
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="643*"/>
+            <ColumnDefinition Width="7*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Left" Width="450" Margin="100,0,0,0">
+            <!-- Заголовок приложения -->
+            <Border Background="#FFFFFF" 
+        BorderBrush="#4A4E69" 
+        BorderThickness="2" 
+        CornerRadius="10" 
+        Padding="20,10" 
+        Margin="0,0,0,15" 
+        HorizontalAlignment="Center">
+
+                <TextBlock Text="♔ ШАХМАТНЫЙ ТУРНИР ♚" 
+               Foreground="#1E1E2E" 
+               FontSize="26" 
+               FontWeight="Bold" 
+               HorizontalAlignment="Center"/>
+            </Border>
+
+            <TextBlock Text="Система автоматической жеребьевки ФИДЕ" 
+                       Foreground="#2B2D42" FontSize="15" FontWeight="Medium"
+                       HorizontalAlignment="Center" Margin="0,0,0,35"/>
+
+            <!-- Кнопка 1: Старт -->
+            <Button x:Name="btnStart" Content="Начать турнир" 
+                    Height="55" FontSize="18" FontWeight="SemiBold"
+                    Background="#A6E3A1" Foreground="#11111B" 
+                    BorderThickness="0" Cursor="Hand" Margin="0,0,0,15"
+                    Click="btnStart_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+
+            <!-- Кнопка 2: Выход -->
+            <Button x:Name="btnExit" Content="Выход из приложения" 
+                    Height="45" FontSize="15" 
+                    Background="#FF121010" Foreground="#FFAB274E" 
+                    BorderThickness="0" Cursor="Hand"
+                    Click="btnExit_Click">
+                <Button.Resources>
+                    <Style TargetType="Border">
+                        <Setter Property="CornerRadius" Value="10"/>
+                    </Style>
+                </Button.Resources>
+            </Button>
+        </StackPanel>
+
+        <TextBlock Text="Powered by Astrogon_Labs" Foreground="#585B70" 
+                   FontSize="11" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,8,15"/>
+    </Grid>
+</Window>

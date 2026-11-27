@@ -1,0 +1,56 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.26100.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Company>$(Astrogon Labs)</Company>
+    <Authors>Astrogon_Labs</Authors>
+    <ApplicationIcon>res_png\Logo_2.ico</ApplicationIcon>
+    <Description>Эта программа для жеребевки на турнирах по Шахматам </Description>
+    <Version>1.0.1.261128</Version>
+    <UseWPF>True</UseWPF>
+    <Title>RoundRabbit1</Title>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="credentials.example.json" />
+    <None Remove="credentials.json" />
+    <None Remove="Instruction.md" />
+    <None Remove="Instruction.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="credentials.example.json" />
+    <Content Include="Instruction.md">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Instruction.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="res_png\Logo_2.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Google.Apis.Sheets.v4" Version="1.77.0.4309" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
