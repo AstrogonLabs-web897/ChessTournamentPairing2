@@ -10,7 +10,7 @@
     <Authors>Astrogon_Labs</Authors>
     <ApplicationIcon>res_png\Logo_2.ico</ApplicationIcon>
     <Description>Эта программа для жеребевки на турнирах по Шахматам </Description>
-    <Version>1.0.1.261128</Version>
+    <Version>1.0.26.1128</Version>
     <UseWPF>True</UseWPF>
     <Title>RoundRabbit1</Title>
   </PropertyGroup>
